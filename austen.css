@@ -1,0 +1,271 @@
+/*------------ Casscading Style Sheet for Jane Austen's Personal Collection of Letters ------------*/
+
+
+/*------------ GENERAL ------------*/
+
+austen {
+    max-width: 100%;
+	background-color:#F8F8F8;
+	} 
+
+letter {
+    display:block;
+	background-color: white;
+    border:1px solid black;
+    color:black;
+    margin-top:35px;
+    margin-left:25%;
+    margin-right:25%;
+    padding-left:40px;
+    padding-right:40px;
+    padding-bottom:40px;
+    padding-top:30px;
+    max-width:50%;
+    }
+ 
+ 
+ /*---------- TEI HEADER ----------*/
+ 
+teiHeader {
+    display:block;
+	background-color:white;
+    border:1px solid black;
+    color:black;
+    margin-top:35px;
+    margin-left:25%;
+    margin-right:25%;
+    padding-left:40px;
+    padding-right:40px;
+    padding-bottom:40px;
+    padding-top:30px;
+    max-width:50%;
+}
+
+
+ /*---------- FILEDESC ----------*/
+note { 
+    display:block;
+    text-align:center;
+    margin: 0 10px 10px 0;
+    font-size:small;
+    font-weight: bolder;
+    font-style: italic;
+}
+
+title {
+    display:block;
+    text-align:center;
+    margin: 10px 10px 10px 10px;
+    font-size:small;
+    font-style: italic;
+}
+
+author {
+    display:block;
+    text-align:center;
+    margin: 10px 10px 10px 10px;
+    font-size:x-large;
+    font-weight: bolder;
+}
+
+collector {
+    display:block;
+    text-align:center;
+    margin: 10px 10px 10px 10px;
+    font-size:small;
+    font-style: italic;
+}
+
+editor {
+    display:block;
+    text-align:center;
+    margin: 10px 10px 10px 10px;
+    font-size:small;
+}
+
+
+publisher {
+    display:block;
+    text-align:center;
+    margin: 0 10px 10px 0;
+    font-size:small;
+}
+
+pubPlace {
+    display:block;
+    text-align:center;
+    margin: 0 10px 10px 0;
+    font-size:small;
+}
+
+pubDate {
+    display:block;
+    text-align:center;
+    margin: 0 10px 10px 0;
+    font-size:small;
+}
+
+sourceDesc {
+      display:block;
+    text-align:center;
+    margin: 0 10px 10px 0;
+    font-size:small;
+}
+
+
+
+
+ /*---------- COPYRIGHT/PRINTERS----------*/
+copyright {
+    display:block;
+    text-align:center;
+    margin: 0 10px 10px 0;
+    font-size:small;
+    font-style:italic;
+}
+
+owner {
+      display:block;
+    text-align:center;
+    margin: 0 10px 10px 0;
+    font-size:small;
+}
+
+
+printerHeading {
+     display:block;
+    text-align:center;
+    margin: 0 10px 10px 0;
+    font-size:small;
+    font-weight: bolder;
+}
+
+
+printerName {
+      display:block;
+    text-align:center;
+    margin: 0 10px 10px 0;
+    font-size:small;
+}
+
+
+
+
+ /*---------- LETTERS ----------*/
+
+heading{
+     display:block;
+    text-align:center;
+    margin: 0 10px 10px 0;
+    font-size:large;
+    font-weight: bolder;
+}
+
+numeral {
+    display:block;
+    text-align: center;
+    margin: 0 10px 10px 0;
+    font-size:xx-large;
+    font-weight: bolder;
+}
+
+locDate {
+    display:block;
+    text-align: right;
+    margin: 0 10px 10px 0;
+    font-size:small;
+}
+
+p {
+    background-color:white;
+    color:black;
+    display:block;
+    text-indent: 50px;
+}
+
+p1 {
+    background-color:white;
+    color:black;
+    display: inline-block;
+    text-indent: 150px;
+}
+
+signature {
+    display:block;
+    text-align: right;
+    margin: 0 10px 10px 0;
+    font-size:small;
+}
+
+end{
+    display:block;
+    text-align: center;
+    margin: 0 10px 10px 0;
+    font-size:small;
+}
+
+br {
+    display: block;
+    margin: 5px 5px 5px 5px;
+    padding: 5px 5px 5px 5px;
+}
+
+
+
+
+ /*---------- TEXTUAL ANALYSIS FEATURES ----------*/
+name {
+    font-style: italic;
+}
+
+place {
+    font-style: italic;
+}
+
+loveTheme{
+   font-style: italic;
+}
+
+genderTheme {
+    font-style: italic;
+}
+ 
+reputationTheme {
+   font-style: italic;
+} 
+
+societyTheme {
+    font-style: italic;
+}
+
+
+
+/*---------- IMAGES ----------*/
+ img {display:inline-block;}
+img[number="img0"] {display:inline-block;
+content:"img placeholder";}
+
+
+
+img[number="img1"] {display:block;
+width: 310px;
+height: 500px;
+margin-left: auto;
+margin-right: auto;
+background-image:url(img1.jpg);}
+
+
+
+ img[number="img2"] {display:block;
+width: 500px;
+height: 125px;
+margin-left: auto;
+margin-right: auto;
+background-image:url(img2.jpg);}
+
+
+
+img[number="img3"] {display:block;
+width: 150px;
+height: 150px;
+background-image:url(img3.jpg);}

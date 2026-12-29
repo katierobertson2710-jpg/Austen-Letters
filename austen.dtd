@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--- Document Type Definition for Jane Austen's Personal Collection of Letters -->
+
+<!-- ROOT ELEMENT -->
+<!ELEMENT austen (teiHeader, letter+)>
+
+
+<!--TEI HEADER-->
+<!ELEMENT teiHeader (fileDesc)>
+<!ATTLIST teiHeader type CDATA #IMPLIED>
+
+<!-- FILEDESC -->
+<!ELEMENT fileDesc (#PCDATA|portrait|titleStmt|br|publicationStmt|sourceDesc)*>
+<!ELEMENT portrait (img, br, note+)>
+<!ELEMENT note (#PCDATA)>
+<!ELEMENT titleStmt (author+, title+, collector, editor)>
+<!ELEMENT author (#PCDATA)>
+<!ELEMENT title (#PCDATA)>
+<!ELEMENT collector (#PCDATA)>
+<!ELEMENT editor (#PCDATA)>
+<!ELEMENT publicationStmt (pubPlace, publisher, pubDate)*>
+<!ELEMENT pubPlace (#PCDATA)>
+<!ELEMENT publisher (#PCDATA)>
+<!ELEMENT pubDate (#PCDATA)>
+<!ELEMENT sourceDesc (bibl)>
+<!ELEMENT bibl (#PCDATA)>
+<!ELEMENT br (#PCDATA)>
+
+  
+<!-- LETTERS -->
+<!ELEMENT letter (#PCDATA|copyrightStmt|printerStmt|img|heading|numeral|locDate|p|p1|br|signature|end)*>
+<!ELEMENT copyrightStmt (copyright, owner)>
+<!ELEMENT copyright (#PCDATA)>
+<!ELEMENT owner (#PCDATA)>
+<!ELEMENT printerStmt (printerHeading, printerName)>
+<!ELEMENT printerHeading (#PCDATA)>
+<!ELEMENT printerName (#PCDATA)>
+<!ELEMENT heading (#PCDATA)>
+<!ELEMENT numeral (#PCDATA)>
+<!ELEMENT locDate (#PCDATA)>
+<!ELEMENT end (#PCDATA)> 
+<!ELEMENT p1 (#PCDATA|img|loveTheme|reputationTheme|societyTheme|place|name)*>
+<!ELEMENT p (#PCDATA|img|loveTheme|reputationTheme|societyTheme|place|name)*>
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT place (#PCDATA)> 
+<!ELEMENT loveTheme (#PCDATA)>
+<!ELEMENT reputationTheme (#PCDATA)>
+<!ELEMENT societyTheme (#PCDATA)>
+<!ELEMENT signature (#PCDATA)>
+
+<!-- IMAGES -->
+<!ELEMENT img ANY >
+<!ATTLIST img number (img0|img1|img2|img3) "img0" >
+
+
+
